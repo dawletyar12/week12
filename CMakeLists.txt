@@ -3,4 +3,4 @@ project(week12)
 
 set(CMAKE_CXX_STANDARD 20)
 
-add_executable(week12 problem1.cpp)
+add_executable(week12 problem6.cpp)
